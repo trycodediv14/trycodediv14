@@ -8,4 +8,9 @@
 - C++ with DSA
 - SQL
 - java
+  
+ ## 🌐 Profiles
+
+🔗 LinkedIn: www.linkedin.com/in/divyam-gupta-1a380331b
+💡 LeetCode: https://leetcode.com/u/uonxXqEufC/
 
